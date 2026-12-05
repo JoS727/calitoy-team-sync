@@ -1,0 +1,11 @@
+[Unit]
+Description=Calitoy team-sync — SuperComputer <-> core8 inventory reconciliation
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/home/ubuntu
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/team-sync
+ExecStart=/usr/bin/python3 /home/ubuntu/team-sync/team_sync.py

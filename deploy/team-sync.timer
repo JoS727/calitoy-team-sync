@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Calitoy team-sync daily (and 5 min after boot)
+
+[Timer]
+OnBootSec=5min
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target
