@@ -2,7 +2,7 @@
   "machine": "supercomputer",
   "role": "Abacus.AI SuperComputer (agent build/host VM)",
   "hostname": "vm",
-  "generated_at": "2026-12-05T20:21:36Z",
+  "generated_at": "2026-12-05T20:21:57Z",
   "services": [
     "calitoy-credit.service",
     "cinewall.service",
@@ -56,12 +56,6 @@
   ],
   "projects": [
     {
-      "name": "${HOME}",
-      "path": "/home/ubuntu/${HOME}",
-      "git_remote": null,
-      "branch": null
-    },
-    {
       "name": "CANVAS_clone",
       "path": "/home/ubuntu/CANVAS_clone",
       "git_remote": "https://github.com/JoS727/CANVAS.git",
@@ -70,18 +64,6 @@
     {
       "name": "CalitoyCore",
       "path": "/home/ubuntu/CalitoyCore",
-      "git_remote": null,
-      "branch": null
-    },
-    {
-      "name": "Downloads",
-      "path": "/home/ubuntu/Downloads",
-      "git_remote": null,
-      "branch": null
-    },
-    {
-      "name": "Downloads-2",
-      "path": "/home/ubuntu/Downloads-2",
       "git_remote": null,
       "branch": null
     },
@@ -108,12 +90,6 @@
       "path": "/home/ubuntu/Tarosyn-Production",
       "git_remote": "https://github.com/JoS727/Tarosyn-Production.git",
       "branch": "main"
-    },
-    {
-      "name": "__pycache__",
-      "path": "/home/ubuntu/__pycache__",
-      "git_remote": null,
-      "branch": null
     },
     {
       "name": "book727_assets",
@@ -170,20 +146,8 @@
       "branch": "master"
     },
     {
-      "name": "comms",
-      "path": "/home/ubuntu/comms",
-      "git_remote": null,
-      "branch": null
-    },
-    {
       "name": "deliverables",
       "path": "/home/ubuntu/deliverables",
-      "git_remote": null,
-      "branch": null
-    },
-    {
-      "name": "diag",
-      "path": "/home/ubuntu/diag",
       "git_remote": null,
       "branch": null
     },
@@ -224,12 +188,6 @@
       "branch": "main"
     },
     {
-      "name": "inbox",
-      "path": "/home/ubuntu/inbox",
-      "git_remote": null,
-      "branch": null
-    },
-    {
       "name": "jeremydean",
       "path": "/home/ubuntu/jeremydean",
       "git_remote": "https://github.com/JoS727/jeremydean.git",
@@ -238,12 +196,6 @@
     {
       "name": "km16_frames",
       "path": "/home/ubuntu/km16_frames",
-      "git_remote": null,
-      "branch": null
-    },
-    {
-      "name": "mini_tasks",
-      "path": "/home/ubuntu/mini_tasks",
       "git_remote": null,
       "branch": null
     },
@@ -272,18 +224,6 @@
       "branch": "master"
     },
     {
-      "name": "pm_runs",
-      "path": "/home/ubuntu/pm_runs",
-      "git_remote": null,
-      "branch": null
-    },
-    {
-      "name": "public",
-      "path": "/home/ubuntu/public",
-      "git_remote": null,
-      "branch": null
-    },
-    {
       "name": "qc67",
       "path": "/home/ubuntu/qc67",
       "git_remote": null,
@@ -306,12 +246,6 @@
       "path": "/home/ubuntu/rally_point_ai",
       "git_remote": "https://github.com/JoS727/rally_point_ai.git",
       "branch": "master"
-    },
-    {
-      "name": "shared",
-      "path": "/home/ubuntu/shared",
-      "git_remote": null,
-      "branch": "HEAD"
     },
     {
       "name": "stemforge",

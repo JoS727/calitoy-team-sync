@@ -1,6 +1,6 @@
 # Calitoy — Single Team Board
 
-_Last sync: 2026-12-05T20:21:36Z_
+_Last sync: 2026-12-05T20:21:57Z_
 
 ## Exchange status
 - SuperComputer ⇄ core8 (OVH): **❌ NOT reachable**
@@ -13,7 +13,7 @@ _Last sync: 2026-12-05T20:21:36Z_
 ### SuperComputer
 - Services: 14 — calitoy-credit.service, cinewall.service, kurced.service, mvapp.service, orgchart-calitoy.service, rallypoint-calitoy.service, stemforge.service, systemd-journald.service, systemd-logind.service, systemd-timesyncd.service, systemd-udevd.service, veil.service, videomaker-worker.service, videomaker.service
 - Domains: 153fa324fe.abacusai.cloud, admin.kurced.com, admin.xcalitoy.com, brain.calitoycore.com, calitoy-videos.abacusai.cloud, calitoy.co, calitoycredit-8565cb.abacusai.cloud, cinema.calitoy.com, cinewall-calitoy.abacusai.cloud, haveyour.fun, haveyour.win, haveyourfun.abacusai.cloud, kaicred.com, kalitoy.com, kurced-calitoy.abacusai.cloud, music.calitoy.com, mvapp-calitoy.abacusai.cloud, orgchart-calitoy.abacusai.cloud, point.vet, rallypoint-calitoy.abacusai.cloud, stamp-calitoy.abacusai.cloud, stemforge-calitoy.abacusai.cloud, stemforge.calitoy.com, veil-calitoy.abacusai.cloud, veil.calitoy.com, videomaker-calitoy.abacusai.cloud, www.calitoy.co
-- Projects: ${HOME}, CANVAS_clone, CalitoyCore, Downloads, Downloads-2, KDP_That_Newsie_Kid, Literary-sparse, MVapp_build, Tarosyn-Production, __pycache__, book727_assets, book727_build, calitoy-cinewall, calitoy-credit, calitoy-orgchart, calitoy-register, calitoy-site, calitoy-stamp, calitoy-videos, comms, deliverables, diag, faceswap_job, faceswap_job-out, github_repos, github_repos-2, hallo2_proof, haveyour-fun, inbox, jeremydean, km16_frames, mini_tasks, not_you_frames, openclaw, openedterminal, paper-boy-art-revision, pm_runs, public, qc67, qc67b, qc67c, rally_point_ai, shared, stemforge, team-sync, veil-messenger, verification_screenshots, wolf_eclipse_assets, wolf_moon_story, wolfeclipse_build, wolfmoon_assets, wolfmoon_build, xmr-test
+- Projects: CANVAS_clone, CalitoyCore, KDP_That_Newsie_Kid, Literary-sparse, MVapp_build, Tarosyn-Production, book727_assets, book727_build, calitoy-cinewall, calitoy-credit, calitoy-orgchart, calitoy-register, calitoy-site, calitoy-stamp, calitoy-videos, deliverables, faceswap_job, faceswap_job-out, github_repos, github_repos-2, hallo2_proof, haveyour-fun, jeremydean, km16_frames, not_you_frames, openclaw, openedterminal, paper-boy-art-revision, qc67, qc67b, qc67c, rally_point_ai, stemforge, team-sync, veil-messenger, verification_screenshots, wolf_eclipse_assets, wolf_moon_story, wolfeclipse_build, wolfmoon_assets, wolfmoon_build, xmr-test
 
 ### core8 (OVH VPS)
 - _No inventory received yet. Deploy `core8_inventory.sh` on core8 and authorize the SSH key so the OVH team's machine reports back._
