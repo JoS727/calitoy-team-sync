@@ -1,0 +1,461 @@
+{
+  "machine": "supercomputer",
+  "role": "Abacus.AI SuperComputer (agent build/host VM)",
+  "hostname": "vm",
+  "generated_at": "2026-12-05T20:20:44Z",
+  "services": [
+    "calitoy-credit.service",
+    "cinewall.service",
+    "kurced.service",
+    "mvapp.service",
+    "orgchart-calitoy.service",
+    "rallypoint-calitoy.service",
+    "stemforge.service",
+    "systemd-journald.service",
+    "systemd-logind.service",
+    "systemd-timesyncd.service",
+    "systemd-udevd.service",
+    "veil.service",
+    "videomaker-worker.service",
+    "videomaker.service"
+  ],
+  "public_hostnames": [
+    "153fa324fe.abacusai.cloud",
+    "mvapp-calitoy.abacusai.cloud",
+    "kurced-calitoy.abacusai.cloud",
+    "stamp-calitoy.abacusai.cloud",
+    "orgchart-calitoy.abacusai.cloud",
+    "calitoy-videos.abacusai.cloud",
+    "videomaker-calitoy.abacusai.cloud",
+    "cinewall-calitoy.abacusai.cloud",
+    "stemforge-calitoy.abacusai.cloud",
+    "veil-calitoy.abacusai.cloud",
+    "calitoycredit-8565cb.abacusai.cloud",
+    "rallypoint-calitoy.abacusai.cloud",
+    "haveyourfun.abacusai.cloud",
+    "brain.calitoycore.com",
+    "music.calitoy.com",
+    "haveyour.win",
+    "kaicred.com",
+    "kalitoy.com",
+    "point.vet"
+  ],
+  "nginx_domains": [
+    "#",
+    "$connection_upgrade",
+    "$host.",
+    "$http_upgrade",
+    "(Custom",
+    "(no",
+    "(shared",
+    "(the",
+    "+",
+    "/etc/nginx/conf.d/haveyourfun.vm.internal.conf",
+    "80",
+    "=",
+    "Abacus",
+    "Custom",
+    "Domains.",
+    "Host",
+    "Manage",
+    "NOTE:",
+    "Served",
+    "Serves",
+    "SuperComputer",
+    "Symlinked",
+    "TLS",
+    "admin.kurced.com",
+    "admin.xcalitoy.com",
+    "after",
+    "arrives",
+    "calitoy.co",
+    "cinema.calitoy.com",
+    "cinewall-calitoy.conf",
+    "context)",
+    "default",
+    "defined",
+    "domain",
+    "domain),",
+    "domain:",
+    "first",
+    "from",
+    "haveyour.fun",
+    "haveyour.win",
+    "hostname",
+    "http",
+    "in",
+    "into",
+    "is",
+    "kaicred.com",
+    "label",
+    "listen",
+    "map",
+    "music.calitoy.com",
+    "native",
+    "of",
+    "on",
+    "only",
+    "origin",
+    "pod",
+    "point.vet",
+    "pointed",
+    "proxy",
+    "real",
+    "server",
+    "so",
+    "stemforge.calitoy.com",
+    "the",
+    "this",
+    "to",
+    "unchanged",
+    "upgrade",
+    "veil.calitoy.com",
+    "verified",
+    "www.calitoy.co",
+    "{"
+  ],
+  "projects": [
+    {
+      "name": "${HOME}",
+      "path": "/home/ubuntu/${HOME}",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "CANVAS_clone",
+      "path": "/home/ubuntu/CANVAS_clone",
+      "git_remote": "https://github.com/JoS727/CANVAS.git",
+      "branch": "main"
+    },
+    {
+      "name": "CalitoyCore",
+      "path": "/home/ubuntu/CalitoyCore",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "Downloads",
+      "path": "/home/ubuntu/Downloads",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "Downloads-2",
+      "path": "/home/ubuntu/Downloads-2",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "KDP_That_Newsie_Kid",
+      "path": "/home/ubuntu/KDP_That_Newsie_Kid",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "Literary-sparse",
+      "path": "/home/ubuntu/Literary-sparse",
+      "git_remote": "https://github.com/JoS727/Literary.git",
+      "branch": "main"
+    },
+    {
+      "name": "MVapp_build",
+      "path": "/home/ubuntu/MVapp_build",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "Tarosyn-Production",
+      "path": "/home/ubuntu/Tarosyn-Production",
+      "git_remote": "https://github.com/JoS727/Tarosyn-Production.git",
+      "branch": "main"
+    },
+    {
+      "name": "__pycache__",
+      "path": "/home/ubuntu/__pycache__",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "book727_assets",
+      "path": "/home/ubuntu/book727_assets",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "book727_build",
+      "path": "/home/ubuntu/book727_build",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "calitoy-cinewall",
+      "path": "/home/ubuntu/calitoy-cinewall",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "calitoy-credit",
+      "path": "/home/ubuntu/calitoy-credit",
+      "git_remote": "https://github.com/JoS727/calitoy-credit.git",
+      "branch": "master"
+    },
+    {
+      "name": "calitoy-orgchart",
+      "path": "/home/ubuntu/calitoy-orgchart",
+      "git_remote": "https://github.com/JoS727/calitoy-orgchart.git",
+      "branch": "main"
+    },
+    {
+      "name": "calitoy-register",
+      "path": "/home/ubuntu/calitoy-register",
+      "git_remote": "https://github.com/JoS727/calitoy-register.git",
+      "branch": "main"
+    },
+    {
+      "name": "calitoy-site",
+      "path": "/home/ubuntu/calitoy-site",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "calitoy-stamp",
+      "path": "/home/ubuntu/calitoy-stamp",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "calitoy-videos",
+      "path": "/home/ubuntu/calitoy-videos",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "comms",
+      "path": "/home/ubuntu/comms",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "deliverables",
+      "path": "/home/ubuntu/deliverables",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "diag",
+      "path": "/home/ubuntu/diag",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "faceswap_job",
+      "path": "/home/ubuntu/faceswap_job",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "faceswap_job-out",
+      "path": "/home/ubuntu/faceswap_job-out",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "github_repos",
+      "path": "/home/ubuntu/github_repos",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "github_repos-2",
+      "path": "/home/ubuntu/github_repos-2",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "hallo2_proof",
+      "path": "/home/ubuntu/hallo2_proof",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "haveyour-fun",
+      "path": "/home/ubuntu/haveyour-fun",
+      "git_remote": "https://github.com/JoS727/haveyour-fun.git",
+      "branch": "main"
+    },
+    {
+      "name": "inbox",
+      "path": "/home/ubuntu/inbox",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "jeremydean",
+      "path": "/home/ubuntu/jeremydean",
+      "git_remote": "https://github.com/JoS727/jeremydean.git",
+      "branch": "main"
+    },
+    {
+      "name": "km16_frames",
+      "path": "/home/ubuntu/km16_frames",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "mini_tasks",
+      "path": "/home/ubuntu/mini_tasks",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "not_you_frames",
+      "path": "/home/ubuntu/not_you_frames",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "openclaw",
+      "path": "/home/ubuntu/openclaw",
+      "git_remote": null,
+      "branch": "HEAD"
+    },
+    {
+      "name": "openedterminal",
+      "path": "/home/ubuntu/openedterminal",
+      "git_remote": "https://github.com/JoS727/openedterminal.git",
+      "branch": "main"
+    },
+    {
+      "name": "paper-boy-art-revision",
+      "path": "/home/ubuntu/paper-boy-art-revision",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "pm_runs",
+      "path": "/home/ubuntu/pm_runs",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "public",
+      "path": "/home/ubuntu/public",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "qc67",
+      "path": "/home/ubuntu/qc67",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "qc67b",
+      "path": "/home/ubuntu/qc67b",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "qc67c",
+      "path": "/home/ubuntu/qc67c",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "rally_point_ai",
+      "path": "/home/ubuntu/rally_point_ai",
+      "git_remote": "https://github.com/JoS727/rally_point_ai.git",
+      "branch": "master"
+    },
+    {
+      "name": "shared",
+      "path": "/home/ubuntu/shared",
+      "git_remote": null,
+      "branch": "HEAD"
+    },
+    {
+      "name": "stemforge",
+      "path": "/home/ubuntu/stemforge",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "team-sync",
+      "path": "/home/ubuntu/team-sync",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "veil-messenger",
+      "path": "/home/ubuntu/veil-messenger",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "verification_screenshots",
+      "path": "/home/ubuntu/verification_screenshots",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "wolf_eclipse_assets",
+      "path": "/home/ubuntu/wolf_eclipse_assets",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "wolf_moon_story",
+      "path": "/home/ubuntu/wolf_moon_story",
+      "git_remote": null,
+      "branch": "master"
+    },
+    {
+      "name": "wolfeclipse_build",
+      "path": "/home/ubuntu/wolfeclipse_build",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "wolfmoon_assets",
+      "path": "/home/ubuntu/wolfmoon_assets",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "wolfmoon_build",
+      "path": "/home/ubuntu/wolfmoon_build",
+      "git_remote": null,
+      "branch": null
+    },
+    {
+      "name": "xmr-test",
+      "path": "/home/ubuntu/xmr-test",
+      "git_remote": null,
+      "branch": null
+    }
+  ],
+  "listening_ports": [
+    22,
+    80,
+    2345,
+    2346,
+    3100,
+    3200,
+    4310,
+    5900,
+    8080,
+    8737,
+    8738,
+    8742,
+    8771,
+    8793,
+    9119,
+    9222,
+    9800,
+    18789,
+    20241,
+    35647,
+    35715,
+    61209
+  ]
+}
