@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:21:57Z",
+  "generated_at": "2026-12-06T08:01:24Z",
   "team": "Calitoy \u2014 single team",
   "exchange": {
     "attempted": true,
@@ -12,9 +12,10 @@
     "machine": "supercomputer",
     "role": "Abacus.AI SuperComputer (agent build/host VM)",
     "hostname": "vm",
-    "generated_at": "2026-12-05T20:21:57Z",
+    "generated_at": "2026-12-06T08:01:24Z",
     "services": [
       "calitoy-credit.service",
+      "calitoy-store-admin.service",
       "cinewall.service",
       "kurced.service",
       "mvapp.service",
@@ -43,14 +44,27 @@
       "calitoycredit-8565cb.abacusai.cloud",
       "rallypoint-calitoy.abacusai.cloud",
       "haveyourfun.abacusai.cloud",
+      "7calitoy.abacusai.cloud",
+      "calitoy-stg1.abacusai.cloud",
+      "calitoy-stg2.abacusai.cloud",
+      "calitoy-stg3.abacusai.cloud",
+      "calitoy-stg5.abacusai.cloud",
+      "calitoy-stg4.abacusai.cloud",
+      "calitoy-stg6.abacusai.cloud",
+      "calitoy-stg7.abacusai.cloud",
+      "calitoy-stg8.abacusai.cloud",
+      "calitoy-stg9.abacusai.cloud",
+      "storeadmin-calitoy.abacusai.cloud",
       "brain.calitoycore.com",
       "music.calitoy.com",
+      "7.calitoy.com",
       "haveyour.win",
       "kaicred.com",
       "kalitoy.com",
       "point.vet"
     ],
     "nginx_domains": [
+      "7.calitoy.com",
       "admin.kurced.com",
       "admin.xcalitoy.com",
       "calitoy.co",
@@ -61,6 +75,15 @@
       "music.calitoy.com",
       "point.vet",
       "stemforge.calitoy.com",
+      "stg1.calitoy.com",
+      "stg2.calitoy.com",
+      "stg3.calitoy.com",
+      "stg4.calitoy.com",
+      "stg5.calitoy.com",
+      "stg6.calitoy.com",
+      "stg7.calitoy.com",
+      "stg8.calitoy.com",
+      "stg9.calitoy.com",
       "veil.calitoy.com",
       "www.calitoy.co"
     ],
@@ -120,6 +143,12 @@
         "branch": "master"
       },
       {
+        "name": "calitoy-command",
+        "path": "/home/ubuntu/calitoy-command",
+        "git_remote": "https://github.com/JoS727/calitoy-command.git",
+        "branch": "main"
+      },
+      {
         "name": "calitoy-credit",
         "path": "/home/ubuntu/calitoy-credit",
         "git_remote": "https://github.com/JoS727/calitoy-credit.git",
@@ -138,14 +167,32 @@
         "branch": "main"
       },
       {
+        "name": "calitoy-registry",
+        "path": "/home/ubuntu/calitoy-registry",
+        "git_remote": null,
+        "branch": null
+      },
+      {
         "name": "calitoy-site",
         "path": "/home/ubuntu/calitoy-site",
         "git_remote": null,
         "branch": "master"
       },
       {
+        "name": "calitoy-staging",
+        "path": "/home/ubuntu/calitoy-staging",
+        "git_remote": null,
+        "branch": "master"
+      },
+      {
         "name": "calitoy-stamp",
         "path": "/home/ubuntu/calitoy-stamp",
+        "git_remote": null,
+        "branch": "master"
+      },
+      {
+        "name": "calitoy-store-admin",
+        "path": "/home/ubuntu/calitoy-store-admin",
         "git_remote": null,
         "branch": "master"
       },
@@ -326,7 +373,9 @@
       3100,
       3200,
       4310,
+      5070,
       5900,
+      7007,
       8080,
       8737,
       8738,
