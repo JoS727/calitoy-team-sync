@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:01:24Z",
+  "generated_at": "2026-12-07T08:00:45Z",
   "team": "Calitoy \u2014 single team",
   "exchange": {
     "attempted": true,
@@ -12,7 +12,7 @@
     "machine": "supercomputer",
     "role": "Abacus.AI SuperComputer (agent build/host VM)",
     "hostname": "vm",
-    "generated_at": "2026-12-06T08:01:24Z",
+    "generated_at": "2026-12-07T08:00:45Z",
     "services": [
       "calitoy-credit.service",
       "calitoy-store-admin.service",
@@ -119,9 +119,21 @@
         "branch": null
       },
       {
+        "name": "Tarosyn",
+        "path": "/home/ubuntu/Tarosyn",
+        "git_remote": "https://github.com/JoS727/Tarosyn.git",
+        "branch": "main"
+      },
+      {
         "name": "Tarosyn-Production",
         "path": "/home/ubuntu/Tarosyn-Production",
         "git_remote": "https://github.com/JoS727/Tarosyn-Production.git",
+        "branch": "main"
+      },
+      {
+        "name": "Tarosyn-Staging",
+        "path": "/home/ubuntu/Tarosyn-Staging",
+        "git_remote": "https://github.com/JoS727/Tarosyn-Staging.git",
         "branch": "main"
       },
       {
@@ -383,7 +395,6 @@
       8771,
       8793,
       9119,
-      9222,
       9800,
       18789,
       20241,
